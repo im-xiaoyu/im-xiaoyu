@@ -8,7 +8,7 @@
 
 <br><br>
 
-<img src="./2b.jpg" width="260" alt="2B — YoRHa unit portrait" />
+<img src="./2b.jpg" alt="2B — YoRHa unit portrait" />
 
 <br><br>
 
